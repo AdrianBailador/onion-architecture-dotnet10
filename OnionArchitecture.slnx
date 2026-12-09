@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/OnionArchitecture.Api/OnionArchitecture.Api.csproj" />
+    <Project Path="src/OnionArchitecture.Application/OnionArchitecture.Application.csproj" />
+    <Project Path="src/OnionArchitecture.Domain/OnionArchitecture.Domain.csproj" />
+    <Project Path="src/OnionArchitecture.DomainServices/OnionArchitecture.DomainServices.csproj" />
+    <Project Path="src/OnionArchitecture.Infrastructure/OnionArchitecture.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/OnionArchitecture.Tests/OnionArchitecture.Tests.csproj" />
+  </Folder>
+</Solution>
